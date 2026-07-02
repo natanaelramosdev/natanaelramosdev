@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👋 Hello, I'm Natanael Ramos
 
-<!--
-**natanaelramosdev/natanaelramosdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Graduate in Systems Analysis and Development (ADS)
 
-Here are some ideas to get you started:
+🔐 Cybersecurity Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+I'm currently building a strong foundation in Cybersecurity by studying:
+
+- 🐍 Python
+- 🐧 Linux
+- 🌐 Networking
+- 🔒 Information Security
+- 🌱 Git & GitHub
+
+My goal is to become a Cybersecurity professional, continuously learning through books, labs, projects and hands-on practice.
+
+---
+
+## 📚 Currently Learning
+
+- 📖 *Grokking Algorithms*
+- 🐍 Python Fundamentals
+- 🌐 Computer Networks
+- 🐧 Linux
+
+---
+
+## 🎯 2026 Goals
+
+- Build a solid Python foundation
+- Master Linux basics
+- Learn Computer Networking
+- Complete hands-on cybersecurity labs
+- Create practical projects on GitHub
+- Land my first Cybersecurity opportunity
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: *(cole aqui o link do seu LinkedIn quando quiser)*
